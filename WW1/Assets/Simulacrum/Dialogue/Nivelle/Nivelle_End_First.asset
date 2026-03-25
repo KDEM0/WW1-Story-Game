@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Nivelle_End_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Generaal Nivelle
+    line: Wat nu?
+    choices:
+    - text: Ik heb het mechanisme gerepareerd. De lijn werkt weer.
+      nextNode: 1
+      onSelect: 3
+      payload: return_nivelle
+  - speaker: Generaal Nivelle
+    line: "\u2026Goed. Dan ben je tenminste nuttig."
+    choices:
+    - text: Dus het plan?
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Nivelle
+    line: 'Ja. Maar onthoud: dit papier is duurder dan jij en ik samen.'
+    choices:
+    - text: ...
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Nivelle
+    line: Hierbij het eerste deel van de map.
+    choices:
+    - text: ...
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Nivelle
+    line: 'Houd het dicht bij je. Het is belangrijk dat je dit niet verliest.
+
+      De
+      centralen mogen ons niet verslaan.'
+    choices:
+    - text: Ik begrijp het.
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Nivelle
+    line: Mooi. Volgende gemachtigde. En wees snel
+    choices:
+    - text: '>'
+      nextNode: -1
+      onSelect: 1
+      payload: find_joffre

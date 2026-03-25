@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Haig_End_FirstMeet
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Generaal Haig
+    line: Welkom terug soldaat, heb je het verdedigingsplan?
+    choices:
+    - text: Ja dat heb ik hier voor u.
+      nextNode: 1
+      onSelect: 3
+      payload: return_haig
+  - speaker: Generaal Haig
+    line: Goed, je hebt een belangrijke taak voltooid, wij zullen jou altijd dankbaar
+      zijn.
+    choices:
+    - text: Dank u wel.
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Haig
+    line: '*hij pauzeert, zijn blik glijdt af naar de horizon*'
+    choices:
+    - text: ...
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Haig
+    line: "\u2026Maar ik ben bang dat je dag nog niet voorbij is"
+    choices:
+    - text: Wat bedoelt u?
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Haig
+    line: 'Er is een tekort aan handen in de ziekenboeg.
+
+      De gewonden blijven
+      binnenstromen, en de artsen kunnen het niet bijbenen.'
+    choices:
+    - text: ...
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Haig
+    line: "\u2026Na wat jij hebt meegemaakt, ben jij de enige die ik vertrouw om
+      daar binnen het hoofd koel te houden."
+    choices:
+    - text: Begrepen, ik meld me daar meteen.
+      nextNode: -1
+      onSelect: 1
+      payload: goto_sickbay

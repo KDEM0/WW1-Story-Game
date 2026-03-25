@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7e9c8badbb742bab38b27881f9c543e, type: 3}
+  m_Name: JournalText
+  m_EditorClassIdentifier: 
+  entries:
+  - id: 0
+    keyword: 1914
+    text: "Hallo, dit is het begin van mijn notities. 1914 was het jaar dat het allemaal
+      was begonnen\u2026 Ik kon er niet stil van liggen toen ik het allemaal hoorde
+      gebeuren."
+  - id: 1
+    keyword: Vermomming
+    text: "Het is nu 1915, het jaar dat ik in het leger vermomd ben gegaan. Tot nu
+      toe heeft niemand het door. In stilte zal ik mijn boek schrijven\u2026\r"
+  - id: 2
+    keyword: Wapenstilstand
+    text: Veel mensen zijn gewond of mentaal beschadigd. De toestanden zijn erg..
+      ik hoop dat er ooit een wapenstilstand komt zodat ze even kunnen uitrusten.
+  - id: 3
+    keyword: von Schlieffenplan
+    text: "Momenteel in Frankrijk worden er dingen gefluisterd over een plan genaamd
+      het von schlieffenplan\u2026 Belgi\xEB wordt momenteel namelijk al aangevallen. "
+  - id: 4
+    keyword: Graven
+    text: "Ik heb geholpen met het graven van de loopgraven, het was zeer moeilijk
+      vooral omdat mijn spieren zo erg begonnen te trillen dat ik het koud begon
+      te hebben\u2026"
+  - id: 5
+    keyword: Nieuwsgierigheid
+    text: "Ik ben benieuwd wat er in het verdedigingsplan staat, ik mocht er niet
+      naar kijken maar het is erg verleidelijk\u2026 Ik zal het nu nog niet doen."
+  - id: 6
+    keyword: Gemobiliseerd
+    text: Het leger wordt nu gemobiliseerd, heel veel mannen hebben nu nieuwe wapens
+      en fietsen. Tom Dunn, een collega heeft mij geholpen om een slaapplek te vinden
+      buiten de loopgraven. Het is vies, maar gelukkig iets.
+  - id: 7
+    keyword: Stilte
+    text: Ik mis mijn bed, het is zo moeilijk om te slapen door de loopgraven. Soms
+      is het eventjes stil omdat er niet geschoten wordt en daarna hoor je grote
+      knallen van geweren die af gaan.
+  - id: 8
+    keyword: Dankbaarheid
+    text: 'Het verbaast mij nog steeds dat twee soldaten mij geholpen hebben om mij
+      dit uniform te geven. Ik ben erg dankbaar voor ze omdat ik anders nooit mee
+      zou zijn gegaan. '
+  - id: 9
+    keyword: Geallieerden
+    text: De dagen blijven aftikken, ik vrees voor onze geallieerden.  Het duitse
+      rijk is sterk en houdt maar niet op.
+  - id: 10
+    keyword: Militarisme
+    text: Ik raak steeds meer gewend aan mijn neppe naam, Denis Smith of the 1st
+      Bn. En de vermomming werkt erg goed, het is alleen oncomfortabel. Ik word wel
+      steeds zieker, ik weet niet hoe lang ik dit nog aan kan.
+  - id: 11
+    keyword: Denis Smith
+    text: "Ik raak steeds meer gewend aan mijn neppe naam, Denis Smith of the 1st
+      Bn. En de vermomming werkt erg goed, het is alleen oncomfortabel. Ik word wel
+      steeds zieker, ik weet niet hoe lang ik dit nog aan kan.\r"
+  - id: 12
+    keyword: Instorten
+    text: Ik val steeds vaker flauw. Ik kan niet meer zo goed schrijven en mensen
+      beginnen verdacht van mij te worden. Binnen de kortste keren zal ik terug moeten
+      gaan naar Engeland.

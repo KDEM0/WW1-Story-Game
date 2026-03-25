@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: General_2_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Second General Armstrong
+    line: Hmph, spit it out soldier!
+    choices:
+    - text: General Squeeze send me.
+      nextNode: 1
+      onSelect: 3
+      payload: talk_to_general_two
+  - speaker: Player
+    line: Private Bootlicker reporting as instructed by General Squeeze! I have come
+      to collect information regarding the battle plan.
+    choices:
+    - text: Continue.
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Second General Armstrong
+    line: Right so, he shouts to another soldier to ready the data. In the meantime
+      i need you to do a task for me, do this and the plan will be yours.
+    choices:
+    - text: What can i do?
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Second General Armstrong
+    line: Blah blah, fusebox, blah blah.
+    choices:
+    - text: Will do
+      nextNode: -1
+      onSelect: 1
+      payload: fix_fuse_box

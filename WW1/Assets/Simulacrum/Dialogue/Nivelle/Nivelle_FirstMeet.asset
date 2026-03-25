@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Nivelle_FirstMeet
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Kapitein Robert Nivelle
+    line: Hallo, soldaat, hoe kan ik je helpen?
+    choices:
+    - text: Ik kom voor het verdedigingsplan van generaal Haig.
+      nextNode: 1
+      onSelect: 3
+      payload: find_nivelle
+  - speaker: Kapitein Robert Nivelle
+    line: "Oh, dus jij bent de soldaat die Haig heeft gestuurd. Dat is interessant\u2026"
+    choices:
+    - text: Ik ben hier op bevel van generaal Haig.
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Kapitein Robert Nivelle
+    line: Goed. Dan weet je ook dat tijd hier dodelijk is.
+    choices:
+    - text: ...
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Kapitein Robert Nivelle
+    line: "Maar\u2026 voordat ik je deel van het plan geef: onze communicatie is
+      weggevallen."
+    choices:
+    - text: Communicatie?
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Kapitein Robert Nivelle
+    line: 'Een mechanisme in de veldlijn is doorgebrand. Zonder die lijn is dit plan
+      waardeloos.
+
+      En wat moet ik daarmee'
+    choices:
+    - text: En wat moet ik daarmee?
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Kapitein Robert Nivelle
+    line: Omdat het een bevel is.
+    choices:
+    - text: ...
+      nextNode: 6
+      onSelect: 0
+      payload: 
+  - speaker: Kapitein Robert Nivelle
+    line: Ga naar Wrench. Hij kan je laten zien wat je moet doen.
+    choices:
+    - text: Jawel kapitein.
+      nextNode: -1
+      onSelect: 1
+      payload: fix_fuse

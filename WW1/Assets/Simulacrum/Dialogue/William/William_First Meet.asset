@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: William_First Meet
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Soldaat William
+    line: HEY, JIJ DAAR! Hoezo sta je niet op de front-line? Ben je nieuw ofzo?
+    choices:
+    - text: Ja ik ben inderdaad nieuw
+      nextNode: 1
+      onSelect: 3
+      payload: william_begin
+  - speaker: Soldaat William
+    line: Oh mijn excuses, Ik zal je gelijk de basis uitleggen. Goed opletten, want
+      ik vertel het maar 1 keer!
+    choices:
+    - text: Kom maar op
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat William
+    line: Sinds je nieuw bent hier in de loopgraven en het best een groot gebied
+      is, zal ik je een kompas geven. Deze zal je de weg leiden.
+    choices:
+    - text: Dank je wel. Komt altijd goed van pas.
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat William
+    line: Vergeet niet, volg de RODE PIJL om mensen of taken te vinden, hierdoor
+      raak je nooit verdwaald.
+    choices:
+    - text: Ik zal het onthouden
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat William
+    line: 'En zodat je echt nooit verdwaald raakt, heb ik een map voor je... Oh,
+      ik zie al dat je een boekje bij je hebt. Ik zou hem daarin bewaren. '
+    choices:
+    - text: Komt goed. Dank je wel
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat William
+    line: Nog 1 ding, zie je dit paneel naast mij? Het kan zijn dat je dingen moet
+      repareren in de loopgraven. Probeer deze naast mij eens te maken. Ik heb momenteel
+      andere dingen te doen...
+    choices:
+    - text: Ik zal mijn best doen
+      nextNode: -1
+      onSelect: 1
+      payload: william_fix

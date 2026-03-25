@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Foch_FirstMeet
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Luitenant Ferdinand Foch
+    line: Kondig jezelf aan soldaat.
+    choices:
+    - text: Ik kom voor het verdedigingsplan van generaal Haig.
+      nextNode: 1
+      onSelect: 3
+      payload: find_foch
+  - speaker: Luitenant Ferdinand Foch
+    line: Hm. Haig stuurt dus boodschappers in plaats van versterking.
+    choices:
+    - text: Ik ben hier op bevel
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Dan gehoorzaam je ook het volgende.
+    choices:
+    - text: ...
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Mijn sidearm is vastgelopen. Ik ga geen bevelen geven met een wapen dat
+      me verraadt.
+    choices:
+    - text: "U wilt dat ik\u2026 uw revolver repareer?"
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Je wilt leven, toch?
+    choices:
+    - text: ...
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Ga naar Coltman. Hij beheert de onderdelen en start de procedure.
+    choices:
+    - text: En daarna?
+      nextNode: 6
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Dan kom je terug. Zonder omwegen. Zonder verhalen.
+    choices:
+    - text: '>'
+      nextNode: -1
+      onSelect: 1
+      payload: fix_revolver

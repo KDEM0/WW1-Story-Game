@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: General_1_Begin_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: First General Squeeze
+    line: What do you need private?
+    choices:
+    - text: Private Bootlicker Reporting for Duty!
+      nextNode: 1
+      onSelect: 3
+      payload: meet_general_one
+  - speaker: First General Squeeze
+    line: I need ya to fetch me the battle plan, from the other generals.
+    choices:
+    - text: Aye, i shall depart!
+      nextNode: -1
+      onSelect: 1
+      payload: talk_to_general_two
+    - text: Where can i find this general?
+      nextNode: 1
+      onSelect: 0
+      payload: 
+  - speaker: First General Squeeze
+    line: Dunno, good luck!
+    choices:
+    - text: Right.
+      nextNode: 0
+      onSelect: 0
+      payload: 

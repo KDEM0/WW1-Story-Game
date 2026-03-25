@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a37c799b83d4484ae7835bdb4a378cc, type: 3}
+  m_Name: BulletItem
+  m_EditorClassIdentifier: 
+  displayName: Bullet
+  kind: 1
+  icon: {fileID: -2915059, guid: c51abee0d12767c40a6a439eca590201, type: 3}
+  ghostIcon: {fileID: 0}
+  ghostPrefab: {fileID: 224980985322981606, guid: 53610370fa4dccc44a9784a96643dd38, type: 3}

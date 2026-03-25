@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f26e7fcf9fae49deb0da991584ff7b35, type: 3}
+  m_Name: SFX Bank
+  m_EditorClassIdentifier: 
+  entries:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: 09130623befbc47489cfaf4be604b16c, type: 3}
+    volume: 0.25
+    pitch: 1.12
+    pitchJitter: 0.04
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: 09130623befbc47489cfaf4be604b16c, type: 3}
+    volume: 0.25
+    pitch: 0.88
+    pitchJitter: 0.04
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: a8e2f3c73264df64b974a1e3b9a5ba82, type: 3}
+    volume: 1
+    pitch: 1
+    pitchJitter: 0.08
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: 29e39090a661dbe4ba15b621a6af50a7, type: 3}
+    volume: 1
+    pitch: 1
+    pitchJitter: 0.08
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: 082d3d73dad7f6141aa7a7d88c2b610e, type: 3}
+    volume: 1
+    pitch: 1
+    pitchJitter: 0.08
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: 983a7363e300aa944a0402734692f45f, type: 3}
+    volume: 1
+    pitch: 1
+    pitchJitter: 0.08
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: 29e39090a661dbe4ba15b621a6af50a7, type: 3}
+    volume: 0.25
+    pitch: 0.8
+    pitchJitter: 0.04

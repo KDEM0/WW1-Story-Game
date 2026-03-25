@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Haig_End_AfterObjective
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Generaal Haig
+    line: Daar ben je weer, soldaat. Dit keer zonder half werk, zie ik
+    choices:
+    - text: Alle generaals hebben hun deel van het plan overgedragen, generaal.
+      nextNode: 1
+      onSelect: 0
+      payload: 
+  - speaker: Generaal Haig
+    line: Uitstekend. Deze kaart is nu de ruggengraat van onze verdediging. Zonder
+      jou zat ze nog in vier verschillende loopgraven te verstoffen.
+    choices:
+    - text: Ik deed gewoon wat nodig was, sir.
+      nextNode: -1
+      onSelect: 4
+      payload: 

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Coltman_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Soldaat Coltman
+    line: Ah. Jij bent die soldaat die denkt dat generaals tijd hebben.
+    choices:
+    - text: Foch stuurde me. Zijn revolver is vastgelopen.
+      nextNode: 1
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat Coltman
+    line: Goed. Jij repareert, ik beoordeel.
+    choices:
+    - text: Wat is het plan?
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Soldaat Coltman
+    line: "Concentratie. Volg de volgorde. E\xE9n fout en je maakt het erger."
+    choices:
+    - text: '[BEGIN REPARATIE]'
+      nextNode: 3
+      onSelect: 5
+      payload: fix_revolver
+  - speaker: Soldaat Coltman
+    line: "Nee. Je hebt \u2018m niet hersteld, je hebt \u2018m beledigd."
+    choices:
+    - text: Ik wil het opnieuw proberen.
+      nextNode: 4
+      onSelect: 5
+      payload: fix_revolver
+  - speaker: Soldaat Coltman
+    line: Goed. Dan leer je tenminste.
+    choices:
+    - text: '[OPNIEUW]'
+      nextNode: 3
+      onSelect: 5
+      payload: fix_revolver

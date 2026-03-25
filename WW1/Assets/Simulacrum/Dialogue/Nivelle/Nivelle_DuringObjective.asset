@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Nivelle_DuringObjective
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Generaal Nivelle
+    line: Ah, daar ben je weer, soldaat. Je ziet er nog heel uit! Dat is tegenwoordig
+      bijna luxe.
+    choices:
+    - text: Begrepen, generaal.
+      nextNode: -1
+      onSelect: 4
+      payload: 
+  - speaker: Generaal Nivelle
+    line: Wat ik nodig heb, is dat jij vooruit blijft gaan. Mijn deel van het verdedigingsplan
+      zit al in jouw handen.
+    choices:
+    - text: Begrijpen, ik ga door naar de volgende positie.
+      nextNode: -1
+      onSelect: 4
+      payload: 

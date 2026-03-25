@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Wrench_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Pionier Wrenchley
+    line: He, jij daar. Jij loopt alsof je denkt dat kogels je respecteren.
+    choices:
+    - text: Ik ben gestuurd door kapitein Nivelle. De zekering is kapot.
+      nextNode: 1
+      onSelect: 0
+      payload: 
+  - speaker: Pionier Wrenchley
+    line: Ja. En daardoor horen we niks, zien we niks, en sterven mensen sneller.
+    choices:
+    - text: ...
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Pionier Wrenchley
+    line: 'Luister goed: ik start de reparatie, maar jij doet het precieze werk.'
+    choices:
+    - text: Wat moet ik doen?
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Pionier Wrenchley
+    line: Focus. Volg de stappen. Niet gokken. Dit is geen kaartspel.
+    choices:
+    - text: '[BEGIN REPARATIE]'
+      nextNode: 4
+      onSelect: 5
+      payload: fix_fuse
+  - speaker: Pionier Wrenchley
+    line: "\u2026Nee. Dat was \u2018bijna\u2019, en bijna is hier hetzelfde als kapot."
+    choices:
+    - text: Kan ik het opnieuw proberen?
+      nextNode: 5
+      onSelect: 0
+      payload: 
+  - speaker: Pionier Wrenchley
+    line: 'Ja. En deze keer: rust. Adem. Dan pas handen.'
+    choices:
+    - text: '[OPNIEUW PROBEREN]'
+      nextNode: 4
+      onSelect: 5
+      payload: fix_fuse

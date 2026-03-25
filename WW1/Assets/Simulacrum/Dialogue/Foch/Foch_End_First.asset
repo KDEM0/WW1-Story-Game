@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1956545eeae14a84871405a12f508837, type: 3}
+  m_Name: Foch_End_First
+  m_EditorClassIdentifier: 
+  startNode: 0
+  nodes:
+  - speaker: Denis Smith (Dorothy)
+    line: De revolver is hersteld. Coltman heeft het gecontroleerd.
+    choices:
+    - text: ...
+      nextNode: 1
+      onSelect: 3
+      payload: return_foch
+  - speaker: Luitenant Ferdinand Foch
+    line: Goed. Dan kan ik weer bevelen geven zonder te gokken.
+    choices:
+    - text: En het plan?
+      nextNode: 2
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Hm. Ik zal het plan snel halen.
+    choices:
+    - text: En het plan?
+      nextNode: 3
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Zorg ervoor dat je het nu echt niet verliest.
+    choices:
+    - text: ...
+      nextNode: 4
+      onSelect: 0
+      payload: 
+  - speaker: Luitenant Ferdinand Foch
+    line: Dit is belangrijk voor ons front tegen de duitsers.
+    choices:
+    - text: Ik ga door.
+      nextNode: -1
+      onSelect: 1
+      payload: find_pershing
